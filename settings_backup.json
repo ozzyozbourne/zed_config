@@ -1,0 +1,44 @@
+{
+    "assistant": {
+        "default_model": {
+            "provider": "zed.dev",
+            "model": "claude-3-5-sonnet-latest"
+        },
+        "version": "2",
+        "enabled": false
+    },
+    "features": {
+        "edit_prediction_provider": "none"
+    },
+    "ssh_connections": [
+        {
+            "host": "ozzy",
+            "projects": [
+                {
+                    "paths": [
+                        "~/assignment2"
+                    ]
+                },
+                {
+                    "paths": [
+                        "~/week2"
+                    ]
+                },
+                {
+                    "paths": [
+                        "~/week3"
+                    ]
+                }
+            ]
+        }
+    ],
+    "ui_font_size": 16,
+    "buffer_font_size": 16,
+    "theme": {
+        "mode": "system",
+        "light": "One Light",
+        "dark": "One Dark"
+    },
+    "vim_mode": true,
+    "relative_line_numbers": true
+}
